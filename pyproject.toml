@@ -1,0 +1,22 @@
+[project]
+name = "transcription-app"
+version = "0.1.0"
+description = "Local transcription app powered by faster-whisper."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "faster-whisper",
+    "streamlit>=1.28.0",
+    "torch",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+
+[tool.uv]
+package = false
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
